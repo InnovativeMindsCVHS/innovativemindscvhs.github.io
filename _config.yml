@@ -1,0 +1,19 @@
+source: root
+
+title: Innovative Minds
+logo: "/assets/images/logo.png"
+email: innovativemindscvhs@gmail.com
+description: >-
+  Innovative Minds is a club at Crescenta Valley High School that promotes a love for mathematics and improves team building and leadership skills.
+  We help students apply their understanding of STEM during competitions (e.g. AMC 10/12, F=MA), tutoring peers, and leading STEM oriented events (e.g. Pioneers Elementary School Math Competition, STEM Expo).
+baseurl: ""
+url: "https://innovativemindscvhs.com"
+github_username: jennaz1
+
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: "default"
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  - jekyll-feed
