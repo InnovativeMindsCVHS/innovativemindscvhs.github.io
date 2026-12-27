@@ -29,8 +29,12 @@ url: "https://innovativemindscvhs.com" # the base hostname & protocol for your s
 #twitter_username: jekyllrb
 github_username:  jennaz1
 # Build settings
-theme: minimal-mistakes-jekyll
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: "default"
+
 plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
   - jekyll-feed
 
 
