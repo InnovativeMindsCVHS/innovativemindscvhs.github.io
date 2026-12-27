@@ -19,19 +19,20 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Innovative Minds
+logo: "/assets/images/logo.png"
 email: innovativemindscvhs@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   Innovative Minds is a club at Crescenta Valley High School that promotes a love for mathematics and improves team building and leadership skills. 
   We help students apply their understanding of STEM during competitions (e.g. AMC 10/12, F=MA), tutoring peers, and leading STEM oriented events (e.g. Pioneers Elementary School Math Competition, STEM Expo).
-baseurl: "/InnovativeMinds" # the subpath of your site, e.g. /blog
+baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://innovativemindscvhs.com" # the base hostname & protocol for your site, e.g. http://example.com
 #twitter_username: jekyllrb
 github_username:  jennaz1
-
 # Build settings
-theme: minima
+theme: minimal-mistakes-jekyll
 plugins:
   - jekyll-feed
+
 
 # Exclude from processing.
 # The following items will not be processed, by default.

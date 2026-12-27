@@ -1,0 +1,8 @@
+
+Jenna:
+  name: Jenna Zhou
+  bio: "Innovative Minds President"
+  links:
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:jzho8609@stu.gusd.net"

@@ -1,0 +1,118 @@
+---
+---
+
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300..800;1,300..800&display=swap");
+$global-font-family: "Inter", sans-serif;
+$header-font-family: "Playfair Display", serif;
+$header-color: rgb(33, 31, 99);
+$link-color: rgb(87, 84, 155);
+$text-color: rgb(0, 0, 0);
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+.greedy-nav a {
+  font-family: "Inter", sans-serif;
+  color: rgba(33, 31, 99,1);
+}
+
+.greedy-nav a:hover {
+  color: $link-color;
+}
+
+
+.page__hero-image {
+  max-height: 350px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.page__hero--overlay {
+  padding: 6em 0;
+  min-height: 280px;
+  background-size: cover;
+  background-position: center;
+}
+
+.page__hero--overlay .page__title{
+  font-size: 4em;
+  color:rgb(233, 244, 255);
+  text-align: center;
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  text-shadow: none;
+}
+
+.card {
+    border-radius: 30px;
+    object-fit: cover;
+    object-position: center;
+    padding: 8px;
+}
+
+.club-photo {
+    height: 300px;
+    padding: 8px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 30px;
+}
+
+.flyer {
+  height: 500px;
+  object-fit: cover;
+  object-position: center;
+}
+
+body {
+  background-color: rgb(240, 247, 255);
+  background-image:
+    linear-gradient(to right, #d9ddee 1px, transparent 1px),
+    linear-gradient(to bottom, #d9ddee 1px, transparent 1px);
+  background-size: 22px 22px;
+  margin: 0;
+  padding: 0;
+}
+
+
+.masthead {
+  background-color: rgb(255, 255, 255);
+  background-image: none;
+  margin: 0;
+  padding: 0;
+  min-height: auto;
+  border-bottom: 3.85px solid #b6d1ff;
+}
+
+
+.btn {
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  color: rgba(33, 31, 99,1);
+  background-color: rgb(203, 202, 222);
+  &:hover {
+    color: rgb(55, 53, 125);
+    background-color: rgb(170, 169, 200);
+  }
+}
+
+.officers-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 1.5rem;
+}
+
+.officer-card {
+  width: 240px;
+}
+
+.page__content .officer-card img {
+  width: 300px !important;
+  height: 400px !important;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 20px;
+  display: block;
+}

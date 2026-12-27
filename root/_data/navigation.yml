@@ -1,0 +1,12 @@
+font: '"Playfair Display", serif'
+
+
+main:
+ - title: "Home"
+   url: "/"
+ - title: "About"
+   url: "/about/"
+ - title: "Join"
+   url: "/join/"
+ - title: "Contact"
+   url: "/contact/"
