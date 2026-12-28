@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-Innovative Minds is a club at Crescenta Valley High School that focuses on encouraging students to think creatively and innovatively. We offer a variety of activities and events throughout the year, including afterschool sessions, tutoring, competitions, and fundraisers.
+Innovative Minds is a club at Crescenta Valley High School (CVHS) that focuses on encouraging students to think creatively and innovatively. We offer a variety of activities and events throughout the year, including afterschool sessions, tutoring, competitions, and fundraisers.
 
 ![Lunch Meeting at CVHS]({{'\assets\images\LunchMeeting2.jpg'}}){: .club-photo}
 ![Lunch Meeting at CVHS]({{'\assets\images\LunchMeeting.jpg'}}){: .club-photo}

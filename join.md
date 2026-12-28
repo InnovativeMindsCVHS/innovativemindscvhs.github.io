@@ -3,7 +3,7 @@ layout: single
 title: Join
 permalink: /join/
 ---
-Anyone is welcome to join our community! Please fill out this form: [Innovative Minds Email List/Interest 2026-27](https://docs.google.com/forms/d/e/1FAIpQLSf94y2G4t8A_-qCHiXWZWe88iSskAXreD4vSCNkPxwjmBMJ6w/viewform?usp=dialog)
+Anyone is welcome to join Innovative Minds CVHS! Please fill out this form: [Innovative Minds Email List/Interest 2026-27](https://docs.google.com/forms/d/e/1FAIpQLSf94y2G4t8A_-qCHiXWZWe88iSskAXreD4vSCNkPxwjmBMJ6w/viewform?usp=dialog)
 
 ## Instagram Updates:
 
